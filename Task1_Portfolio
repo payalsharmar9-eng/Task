@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        .about img {
+            width: 150px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style-type: square;
+            margin-left: 20px;
+        }
+
+        .projects div {
+            margin-bottom: 15px;
+        }
+
+        a {
+            color: #1e3a8a;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Payal Sharma</h1>
+        <p>Web Developer | Designer | Beginner</p>
+    </header>
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>About Me</h2>
+        <img src="your-image.jpg" alt="My Photo">
+        <p>
+            Hello! I am a beginner web developer learning HTML and CSS.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Basic JavaScript</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects">
+        <h2>Projects</h2>
+        <div>
+            <h3>Landing Page</h3>
+            <p>A simple landing page using HTML and CSS.</p>
+        </div>
+        <div>
+            <h3>Calculator</h3>
+            <p>A basic calculator using HTML, CSS, and JavaScript.</p>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section>
+        <h2>Resume</h2>
+        <p>
+            <a href="PAYLCV.pdf" download>Download My Resume (PDF)</a>
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section>
+        <h2>Contact</h2>
+        <p>Email: payalsharmar9@email.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Payal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
